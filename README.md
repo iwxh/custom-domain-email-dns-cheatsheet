@@ -1,6 +1,6 @@
 # Custom Domain Email DNS Cheatsheet & Troubleshooting Handbook
 
-> **English** | [简体中文](./README.zh-CN.md) | [Launch & Migration Checklist](./CHECKLIST.md)
+> **English** | [简体中文](./README.zh-CN.md) | [Registrar DNS Templates](./templates/dns-records-by-registrar.md) | [550 Bounce Decoder](./troubleshooting/bounce-codes-550-cheatsheet.md) | [Launch & Migration Checklist](./CHECKLIST.md)
 
 A practical, vendor-neutral quick reference for configuring **MX, SPF, DKIM, and DMARC** on custom domains, avoiding registrar-specific traps, and fixing `550 5.7.1`, `SPF PermError`, and spam-folder delivery issues.
 
@@ -78,7 +78,7 @@ v=spf1 include:_spf.mailsuro.com include:amazonses.com ~all
 | `421 4.7.0` / `451 4.7.1`     | Temporary throttling (typical on brand-new domains)                            | Slow volume and follow a [14-day manual warm-up plan](https://mailsuro.com/en/guides/new-domain-email-warmup-14-day-plan/) |
 | `552 5.2.2` / `552 5.3.4`     | Recipient mailbox full or attachment over server cap                           | Compress attachment or link to a hosted file                                                                               |
 
-Full troubleshooting playbook: [Fix 550 5.7.1, SPF PermError & DKIM Bounces](https://mailsuro.com/en/guides/email-bounce-codes-550-spf-dkim-fix/)
+Full troubleshooting playbook: [SMTP Bounce Codes Cheatsheet](./troubleshooting/bounce-codes-550-cheatsheet.md) · [Fix 550 5.7.1, SPF PermError & DKIM Bounces](https://mailsuro.com/en/guides/email-bounce-codes-550-spf-dkim-fix/)
 
 ---
 
@@ -109,6 +109,9 @@ Maintained as free public utilities by [Mailsuro](https://mailsuro.com/en/):
 - **[SPF & DMARC Record Generator](https://mailsuro.com/en/tools/spf-dmarc-generator/)** — Merge existing SPF records with 13+ mail providers while counting DNS lookups live.
 - **[100% Browser-Local Email Header Analyzer](https://mailsuro.com/en/tools/header-analyzer/)** — Zero-upload parser for raw headers: checks `Authentication-Results`, hop-by-hop delays, clock skew, and TLS encryption strictly in your browser.
 - **[Business Email Name & HTML Signature Generator](https://mailsuro.com/en/tools/email-name-generator/)** — Plan role addresses (`hello@`, `support@`, `billing@`) and export client-safe HTML signatures locally.
+- **[Custom Domain Email Cost Calculator](https://mailsuro.com/en/tools/email-cost-calculator/)** — Compare bundled custom-domain email pricing vs per-seat Google Workspace, Microsoft 365, Fastmail, and Zoho Mail (including role aliases & IMAP/SMTP rules).
+
+Looking for copy-paste DNS templates per provider? See [Registrar DNS Templates](./templates/dns-records-by-registrar.md).
 
 ---
 

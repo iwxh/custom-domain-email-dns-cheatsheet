@@ -1,6 +1,6 @@
 # 自定义域名邮箱 DNS 配置速查与排错手册
 
-> [English](./README.md) | **简体中文** | [新域名上线与零丢信迁移检查清单](./CHECKLIST.md)
+> [English](./README.md) | **简体中文** | [主流域名商 DNS 模板](./templates/dns-records-by-registrar.md) | [550 退信排错速查](./troubleshooting/bounce-codes-550-cheatsheet.md) | [新域名上线与零丢信迁移检查清单](./CHECKLIST.md)
 
 一份面向个人开发者、外贸 SOHO、独立工作室与运维同学的**自定义域名邮箱 DNS 速查与排错手册**：涵盖 MX / SPF / DKIM / DMARC 写法、主流域名商避坑、高频退信代码（`550 5.7.1` / `SPF PermError` / `DKIM Fail`）速查，以及 DMARC 三阶段安全升级路线。
 
@@ -103,12 +103,15 @@ v=DMARC1; p=reject; adkim=r; aspf=r; rua=mailto:dmarc@example.com
 
 ## 6. 配套免费在线诊断工具（免登录、打开即用）
 
-由 [Mailsuro](https://mailsuro.com/zh/) 长期维护的 4 款免费域名邮箱公开工具：
+由 [Mailsuro](https://mailsuro.com/zh/) 长期维护的 5 款免费域名邮箱公开工具：
 
 - **[免费域名邮箱 DNS 健康检测工具](https://mailsuro.com/zh/tools/dns-check/)**：一键查实时 MX、SPF（含重复与 10 次查询超限检测）、DMARC 与常见 DKIM，输出 0–100 分与修复建议。
 - **[免费 SPF & DMARC 记录生成器](https://mailsuro.com/zh/tools/spf-dmarc-generator/)**：勾选 13+ 主流邮件服务商，自动与旧 SPF 去重合并并实时计算 DNS 查询次数。
 - **[100% 本地解析邮件头 Header 诊断器](https://mailsuro.com/zh/tools/header-analyzer/)**：纯浏览器本地解析（零上传、自动剔除正文），查看 SPF/DKIM/DMARC 校验结果、逐跳延迟与 TLS 加密状态。
 - **[企业/个人域名邮箱命名与 HTML 签名生成器](https://mailsuro.com/zh/tools/email-name-generator/)**：按业务场景规划角色邮箱前缀，并本地生成兼容主流客户端的 HTML 签名。
+- **[企业/域名邮箱费用计算器](https://mailsuro.com/zh/tools/email-cost-calculator/)**：输入团队人数与角色邮箱数，秒算 Google Workspace / 腾讯 / 阿里 / 网易按人头收费与 Mailsuro 打包套餐的真实年费差价。
+
+按域名商直接复制配置请看：[主流域名商 DNS 复制模板](./templates/dns-records-by-registrar.md) · [SMTP 550 退信排错速查](./troubleshooting/bounce-codes-550-cheatsheet.md)。
 
 ---
 
