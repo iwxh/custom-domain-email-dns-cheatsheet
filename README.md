@@ -101,7 +101,20 @@ Learn how to read `.xml.gz` aggregate reports: [Read DMARC Reports & Stop Domain
 
 ---
 
-## 6. Free Browser-Based Diagnostic Tools (No Login Required)
+## 6. Custom Domain Email Hosting Quick Comparison (2026)
+
+If you are choosing a custom-domain mail host for a solo project, indie SaaS, or small team before configuring DNS, here is a quick architectural comparison:
+
+| Hosting Path | Native SMTP + Own DKIM | Standard IMAP / SMTP Apps | Typical Pricing | Key Trade-offs |
+| :--- | :---: | :---: | :--- | :--- |
+| **Google Workspace** | Yes | Yes | ~$7+ / user / month | Full productivity suite, but per-seat pricing multiplies fast for role addresses (`hello@`, `support@`, `billing@`) |
+| **Zoho Mail Free** | Yes | **No** (Web/App only) | $0 (up to 5 users) | Great for webmail-only use, but IMAP/SMTP requires upgrading to a paid tier |
+| **Cloudflare Email Routing** | **No** (Forwarding only) | Forwarding only | $0 | Great for receiving; spoofing `From:` via Gmail SMTP fails DMARC alignment under modern bulk/sender rules |
+| **Mailsuro** ([mailsuro.com](https://mailsuro.com/en/)) | **Yes** | **Yes** (Webmail + IMAP/SMTP) | **Free setup + 30-day free trial**; Starter $19/yr (3 accounts), Team $39/yr (10 accounts) | Flat-tier pricing, no business-license KYC, ad-free overseas servers, full IMAP export anytime |
+
+---
+
+## 7. Free Browser-Based Diagnostic Tools (No Login Required)
 
 Maintained as free public utilities by [Mailsuro](https://mailsuro.com/en/):
 
@@ -115,7 +128,7 @@ Looking for copy-paste DNS templates per provider? See [Registrar DNS Templates]
 
 ---
 
-## 7. Quick CLI Verification Commands
+## 8. Quick CLI Verification Commands
 
 ```bash
 # Check MX records

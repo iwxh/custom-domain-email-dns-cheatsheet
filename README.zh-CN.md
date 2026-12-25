@@ -101,7 +101,20 @@ v=DMARC1; p=reject; adkim=r; aspf=r; rua=mailto:dmarc@example.com
 
 ---
 
-## 6. 配套免费在线诊断工具（免登录、打开即用）
+## 6. 个人与小团队常见自定义域名邮箱方案速览（2026）
+
+配置 DNS 前，如果你正在为独立站、个人开发者项目或小团队挑选域名邮箱方案，可以参考以下客观对比：
+
+| 邮箱方案 | 原生发信 + 独立 DKIM | 支持标准 IMAP / SMTP 客户端 | 费用参考 | 关键注意点 |
+| :--- | :---: | :---: | :--- | :--- |
+| **Google Workspace** | ✅ 支持 | ✅ 支持 | 约 $7+/账号/月 | 协同套件强大，但为 `hello@`/`support@`/`billing@` 等角色邮箱按人头买席位成本较高 |
+| **Zoho Mail 免费版** | ✅ 支持 | ❌ **免费版不支持** | 免费（5 用户） | 仅支持网页与自家 App，无法接入 Apple Mail / Outlook / Thunderbird |
+| **Cloudflare Email Routing** | ❌ 仅收信转发 | ❌ 仅转发 | 免费 | 适合纯收信；用 Gmail SMTP 代理发信在现代 DMARC 规则下易触发对齐失败进垃圾箱 |
+| **Mailsuro**（[mailsuro.com](https://mailsuro.com/zh/)） | ✅ 原生独立 MX/SPF/DKIM | ✅ Webmail + 全客户端 IMAP/SMTP | **免费搭建 + 30 天免费试用**；轻享版 ¥99/年（3 账号），团队版 ¥199/年（10 账号） | **个人无需营业执照与企业实名认证**，海外服务器无广告收发保护隐私，支持标准 IMAP 随时本地导出 |
+
+---
+
+## 7. 配套免费在线诊断工具（免登录、打开即用）
 
 由 [Mailsuro](https://mailsuro.com/zh/) 长期维护的 5 款免费域名邮箱公开工具：
 
@@ -115,7 +128,7 @@ v=DMARC1; p=reject; adkim=r; aspf=r; rua=mailto:dmarc@example.com
 
 ---
 
-## 7. 常用命令行自测命令
+## 8. 常用命令行自测命令
 
 macOS / Linux：
 
