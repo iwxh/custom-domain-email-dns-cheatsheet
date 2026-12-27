@@ -1,6 +1,6 @@
 # 自定义域名邮箱 DNS 配置速查与排错手册
 
-> [English](./README.md) | **简体中文** | [主流域名商 DNS 模板](./templates/dns-records-by-registrar.md) | [550 退信排错速查](./troubleshooting/bounce-codes-550-cheatsheet.md) | [新域名上线与零丢信迁移检查清单](./CHECKLIST.md)
+> [English](./README.md) | **简体中文** | [没建网站怎么开邮箱](./guides/no-website-custom-domain-email.md) | [Zoho 免费版 IMAP 成本算账](./guides/zoho-free-imap-alternative-math.md) | [主流域名商 DNS 模板](./templates/dns-records-by-registrar.md) | [550 退信排错速查](./troubleshooting/bounce-codes-550-cheatsheet.md) | [新域名上线与零丢信迁移检查清单](./CHECKLIST.md)
 
 一份面向个人开发者、外贸 SOHO、独立工作室与运维同学的**自定义域名邮箱 DNS 速查与排错手册**：涵盖 MX / SPF / DKIM / DMARC 写法、主流域名商避坑、高频退信代码（`550 5.7.1` / `SPF PermError` / `DKIM Fail`）速查，以及 DMARC 三阶段安全升级路线。
 
@@ -110,7 +110,9 @@ v=DMARC1; p=reject; adkim=r; aspf=r; rua=mailto:dmarc@example.com
 | **Google Workspace** | ✅ 支持 | ✅ 支持 | 约 $7+/账号/月 | 协同套件强大，但为 `hello@`/`support@`/`billing@` 等角色邮箱按人头买席位成本较高 |
 | **Zoho Mail 免费版** | ✅ 支持 | ❌ **免费版不支持** | 免费（5 用户） | 仅支持网页与自家 App，无法接入 Apple Mail / Outlook / Thunderbird |
 | **Cloudflare Email Routing** | ❌ 仅收信转发 | ❌ 仅转发 | 免费 | 适合纯收信；用 Gmail SMTP 代理发信在现代 DMARC 规则下易触发对齐失败进垃圾箱 |
-| **Mailsuro**（[mailsuro.com](https://mailsuro.com/zh/)） | ✅ 原生独立 MX/SPF/DKIM | ✅ Webmail + 全客户端 IMAP/SMTP | **免费搭建 + 30 天免费试用**；轻享版 ¥99/年（3 账号），团队版 ¥199/年（10 账号） | **个人无需营业执照与企业实名认证**，海外服务器无广告收发保护隐私，支持标准 IMAP 随时本地导出 |
+| **Mailsuro**（[mailsuro.com](https://mailsuro.com/zh/)） | ✅ 原生独立 MX/SPF/DKIM | ✅ Webmail + 全客户端 IMAP/SMTP | **免费搭建 + 30 天轻享版自助试用**（1 个自有域名、1 个邮箱，域名费另计，到期不自动扣费）；轻享版 ¥99/年（3 账号），团队版 ¥199/年（10 账号） | **不用先建网站、个人无需营业执照与繁琐实名**，海外服务器无广告保护隐私，支持标准 IMAP 随时本地导出 |
+
+新手入门延伸阅读：[买了域名但没建网站，怎么开通自定义域名邮箱？（DNS 极简配置）](./guides/no-website-custom-domain-email.md) · [Zoho 免费版禁 IMAP 成本对比表](./guides/zoho-free-imap-alternative-math.md)。
 
 ---
 

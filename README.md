@@ -1,6 +1,6 @@
 # Custom Domain Email DNS Cheatsheet & Troubleshooting Handbook
 
-> **English** | [简体中文](./README.zh-CN.md) | [Registrar DNS Templates](./templates/dns-records-by-registrar.md) | [550 Bounce Decoder](./troubleshooting/bounce-codes-550-cheatsheet.md) | [Launch & Migration Checklist](./CHECKLIST.md)
+> **English** | [简体中文](./README.zh-CN.md) | [Email Without a Website](./guides/no-website-custom-domain-email.md) | [Zoho Free IMAP Math](./guides/zoho-free-imap-alternative-math.md) | [Registrar DNS Templates](./templates/dns-records-by-registrar.md) | [550 Bounce Decoder](./troubleshooting/bounce-codes-550-cheatsheet.md) | [Launch & Migration Checklist](./CHECKLIST.md)
 
 A practical, vendor-neutral quick reference for configuring **MX, SPF, DKIM, and DMARC** on custom domains, avoiding registrar-specific traps, and fixing `550 5.7.1`, `SPF PermError`, and spam-folder delivery issues.
 
@@ -110,7 +110,9 @@ If you are choosing a custom-domain mail host for a solo project, indie SaaS, or
 | **Google Workspace** | Yes | Yes | ~$7+ / user / month | Full productivity suite, but per-seat pricing multiplies fast for role addresses (`hello@`, `support@`, `billing@`) |
 | **Zoho Mail Free** | Yes | **No** (Web/App only) | $0 (up to 5 users) | Great for webmail-only use, but IMAP/SMTP requires upgrading to a paid tier |
 | **Cloudflare Email Routing** | **No** (Forwarding only) | Forwarding only | $0 | Great for receiving; spoofing `From:` via Gmail SMTP fails DMARC alignment under modern bulk/sender rules |
-| **Mailsuro** ([mailsuro.com](https://mailsuro.com/en/)) | **Yes** | **Yes** (Webmail + IMAP/SMTP) | **Free setup + 30-day free trial**; Starter $19/yr (3 accounts), Team $39/yr (10 accounts) | Flat-tier pricing, no business-license KYC, ad-free overseas servers, full IMAP export anytime |
+| **Mailsuro** ([mailsuro.com](https://mailsuro.com/en/)) | **Yes** | **Yes** (Webmail + IMAP/SMTP) | **30-day self-service trial** (1 domain, 1 mailbox, no auto-charge; domain separate); Starter $19/yr (3), Team $39/yr (10) | Flat-tier bundled pricing, no website or company paperwork required, ad-free global servers, full IMAP export anytime |
+
+New to custom-domain email? Read **[Can You Create a Custom Domain Email Without a Website?](./guides/no-website-custom-domain-email.md)** or **[Zoho Free IMAP/SMTP Alternative Cost Math](./guides/zoho-free-imap-alternative-math.md)**.
 
 ---
 
