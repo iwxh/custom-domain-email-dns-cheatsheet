@@ -1,6 +1,6 @@
 # 自定义域名邮箱 DNS 配置速查与排错手册
 
-> [English](./README.md) | **简体中文** | [没建网站怎么开邮箱](./guides/no-website-custom-domain-email.md) | [Zoho 免费版 IMAP 成本算账](./guides/zoho-free-imap-alternative-math.md) | [主流域名商 DNS 模板](./templates/dns-records-by-registrar.md) | [550 退信排错速查](./troubleshooting/bounce-codes-550-cheatsheet.md) | [新域名上线与零丢信迁移检查清单](./CHECKLIST.md)
+> [English](./README.md) | **简体中文** | [邮件头 Header 排错速查](./guides/email-header-debugging-cheatsheet.md) | [企业邮箱命名规范](./guides/business-email-naming-guide.md) | [没建网站怎么开邮箱](./guides/no-website-custom-domain-email.md) | [Zoho 免费版 IMAP 成本算账](./guides/zoho-free-imap-alternative-math.md) | [主流域名商 DNS 模板](./templates/dns-records-by-registrar.md) | [550 退信排错速查](./troubleshooting/bounce-codes-550-cheatsheet.md) | [新域名上线与零丢信迁移检查清单](./CHECKLIST.md)
 
 一份面向个人开发者、外贸 SOHO、独立工作室与运维同学的**自定义域名邮箱 DNS 速查与排错手册**：涵盖 MX / SPF / DKIM / DMARC 写法、主流域名商避坑、高频退信代码（`550 5.7.1` / `SPF PermError` / `DKIM Fail`）速查，以及 DMARC 三阶段安全升级路线。
 

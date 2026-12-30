@@ -1,6 +1,6 @@
 # Custom Domain Email DNS Cheatsheet & Troubleshooting Handbook
 
-> **English** | [简体中文](./README.zh-CN.md) | [Email Without a Website](./guides/no-website-custom-domain-email.md) | [Zoho Free IMAP Math](./guides/zoho-free-imap-alternative-math.md) | [Registrar DNS Templates](./templates/dns-records-by-registrar.md) | [550 Bounce Decoder](./troubleshooting/bounce-codes-550-cheatsheet.md) | [Launch & Migration Checklist](./CHECKLIST.md)
+> **English** | [简体中文](./README.zh-CN.md) | [Email Header Debugging](./guides/email-header-debugging-cheatsheet.md) | [Business Email Naming](./guides/business-email-naming-guide.md) | [Email Without a Website](./guides/no-website-custom-domain-email.md) | [Zoho Free IMAP Math](./guides/zoho-free-imap-alternative-math.md) | [Registrar DNS Templates](./templates/dns-records-by-registrar.md) | [550 Bounce Decoder](./troubleshooting/bounce-codes-550-cheatsheet.md) | [Launch & Migration Checklist](./CHECKLIST.md)
 
 A practical, vendor-neutral quick reference for configuring **MX, SPF, DKIM, and DMARC** on custom domains, avoiding registrar-specific traps, and fixing `550 5.7.1`, `SPF PermError`, and spam-folder delivery issues.
 
